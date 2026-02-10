@@ -1,0 +1,14 @@
+C:\Users\leiti\Desktop\Visual-Studio\Pasta configuração do ambiente de desenvolvimento\bin\Debug\net10.0\Pasta configuração do ambiente de desenvolvimento.exe
+C:\Users\leiti\Desktop\Visual-Studio\Pasta configuração do ambiente de desenvolvimento\bin\Debug\net10.0\Pasta configuração do ambiente de desenvolvimento.deps.json
+C:\Users\leiti\Desktop\Visual-Studio\Pasta configuração do ambiente de desenvolvimento\bin\Debug\net10.0\Pasta configuração do ambiente de desenvolvimento.runtimeconfig.json
+C:\Users\leiti\Desktop\Visual-Studio\Pasta configuração do ambiente de desenvolvimento\bin\Debug\net10.0\Pasta configuração do ambiente de desenvolvimento.dll
+C:\Users\leiti\Desktop\Visual-Studio\Pasta configuração do ambiente de desenvolvimento\bin\Debug\net10.0\Pasta configuração do ambiente de desenvolvimento.pdb
+C:\Users\leiti\Desktop\Visual-Studio\Pasta configuração do ambiente de desenvolvimento\obj\Debug\net10.0\Pasta configuração do ambiente de desenvolvimento.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\leiti\Desktop\Visual-Studio\Pasta configuração do ambiente de desenvolvimento\obj\Debug\net10.0\Pasta configuração do ambiente de desenvolvimento.AssemblyInfoInputs.cache
+C:\Users\leiti\Desktop\Visual-Studio\Pasta configuração do ambiente de desenvolvimento\obj\Debug\net10.0\Pasta configuração do ambiente de desenvolvimento.AssemblyInfo.cs
+C:\Users\leiti\Desktop\Visual-Studio\Pasta configuração do ambiente de desenvolvimento\obj\Debug\net10.0\Pasta configuração do ambiente de desenvolvimento.csproj.CoreCompileInputs.cache
+C:\Users\leiti\Desktop\Visual-Studio\Pasta configuração do ambiente de desenvolvimento\obj\Debug\net10.0\Pasta configuração do ambiente de desenvolvimento.dll
+C:\Users\leiti\Desktop\Visual-Studio\Pasta configuração do ambiente de desenvolvimento\obj\Debug\net10.0\refint\Pasta configuração do ambiente de desenvolvimento.dll
+C:\Users\leiti\Desktop\Visual-Studio\Pasta configuração do ambiente de desenvolvimento\obj\Debug\net10.0\Pasta configuração do ambiente de desenvolvimento.pdb
+C:\Users\leiti\Desktop\Visual-Studio\Pasta configuração do ambiente de desenvolvimento\obj\Debug\net10.0\Pasta configuração do ambiente de desenvolvimento.genruntimeconfig.cache
+C:\Users\leiti\Desktop\Visual-Studio\Pasta configuração do ambiente de desenvolvimento\obj\Debug\net10.0\ref\Pasta configuração do ambiente de desenvolvimento.dll
